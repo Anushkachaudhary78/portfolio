@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    width: 90%;
+    margin: 20px auto;
+    display: flex;
+    background-color: white;
+}
+
+.content hr{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.line{
+    width:235px;
+    margin-bottom: 15px;
+}
+
+.sidebar{
+    width: 30%;
+    background-color: #1f3a56;
+    color: white;
+    padding: 20px;
+    text-align: left;
+}
+
+.profile-img{
+    width: 370px;
+    height: 300px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.sidebar h2{
+    margin-bottom: 10px;
+    color: white;
+}
+
+.sidebar h4{
+    margin-bottom: 15px;
+    color: #d6e4f0;
+}
+
+.sidebar p{
+    margin-bottom: 100px;
+    line-height: 1.5;
+}
+
+.menu{
+    width: 60%;
+    margin: 0 auto 100px auto;
+    border: 2px solid white;
+    padding: 20px;
+    text-align: center;
+}
+
+.menu a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+}
+
+.social-links a{
+    color: white;
+    text-decoration: none;
+    margin: 20px 20px 10px 30px;
+}
+
+.content{
+    width: 70%;
+    padding: 30px;
+}
+
+.content section{
+    margin-bottom: 30px;
+}
+
+.key{
+    margin-bottom: 20px;
+}
+
+.content h1,h2{
+    color: #1f3a56;
+    margin-bottom: 10px;
+}
+
+.content h3{
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.content p{
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+.content ul{
+    margin-left: 20px;
+}
+
+.content li{
+    margin-bottom: 5px;
+}
